@@ -1,0 +1,1 @@
+Hier beschrijf ik de analyse fase
