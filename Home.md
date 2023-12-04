@@ -2,11 +2,11 @@ Welcome to the fix-the-flow-interactive-website wiki!
 
 ## Navigeer: 
 
-*  [Analyseren 🧐](https://github.com/latoyaln/look-and-feel-corporate-identity/wiki/Analyseren)
-*  [Bouwen 🔧](https://github.com/latoyaln/look-and-feel-corporate-identity/wiki/Bouwen)
-*  [Integreren 📤](https://github.com/latoyaln/look-and-feel-corporate-identity/wiki/Integreren)
-*  [Ontwerpen ✏️](https://github.com/latoyaln/look-and-feel-corporate-identity/wiki/Ontwerpen)
-*  [Testen 🔬](https://github.com/latoyaln/look-and-feel-corporate-identity/wiki/Testen)
+*  [Analyseren 🧐](https://github.com/latoyaln/fix-the-flow-interactive-website/wiki/Analyseren)
+*  [Bouwen 🔧](https://github.com/latoyaln/fix-the-flow-interactive-website/wiki/Bouwen)
+*  [Integreren 📤](https://github.com/latoyaln/fix-the-flow-interactive-website/wiki/Integreren)
+*  [Ontwerpen ✏️](https://github.com/latoyaln/fix-the-flow-interactive-website/wiki/Ontwerpen)
+*  [Testen 🔬](https://github.com/latoyaln/fix-the-flow-interactive-website/wiki/Testen)
 
 
 ### De opdracht:
