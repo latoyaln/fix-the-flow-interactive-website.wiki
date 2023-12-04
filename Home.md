@@ -11,7 +11,7 @@ Welcome to the fix-the-flow-interactive-website wiki!
 
 ### De opdracht:
 
-In deze repository los ik de user story "Als gebruiker kan ik door de initiatieven filteren" op 
+In deze repository los ik de user story "Als gebruiker wil ik door de initiatieven filteren zodat ik gemakkelijk vind wat ik zoek" op 
 
 Deze repositroy is opgelost als ik:
 
