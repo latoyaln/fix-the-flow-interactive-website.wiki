@@ -11,7 +11,13 @@ Welcome to the fix-the-flow-interactive-website wiki!
 
 ### De opdracht:
 
-Ontwerp en maak voor een opdrachtgever een component of website op basis van een bestaande huisstijl
+In deze repository los ik de user story "Als gebruiker kan ik door de initiatieven filteren" op 
+
+Deze repositroy is opgelost als ik:
+
+ - Een interactie heb gecodeerd en het proces en eindresultaat gedocumenteerd in de Readme
+ - Een code/design review heb gedaan, issues aangemaakt en de feedback verwerkt
+ - Een user test heb uitgevoerd en de test gedocumenteerd in de wiki
 
 
 ### Over de hallen:
