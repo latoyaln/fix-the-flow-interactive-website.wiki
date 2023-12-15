@@ -11,3 +11,8 @@ Filteren op sporten
 
 ### Scenario
 Je bent de laatste tijd minder actief bezig en wilt graag weer sport op pakken. Bekijk welk filter op jouw wens aansluiten en bekijk vervolgens dit initiatief.
+
+### Advies
+
+
+De filter is duidelijk en heeft een clean look. Alleen als je bij initiatieven scrollt en klikt op meer informatie weet je niet waar je naar toe gaat. Je wordt geleid naar een andere pagina maar het zou misschien ook een idee zijn om op dezelfde pagina te blijven en daar meer informatie te krijgen. Ook werkt de meer informatie knop alleen als je op de tekst 'meer informatie' klikt. Het zou fijn zijn als de button zelf werkt dus niet alleen het woord. Dit kan door bijvoorbeeld een label te maken.
