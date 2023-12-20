@@ -22,10 +22,3 @@ Eerst:
 Na click:
 ![Schermafbeelding 2023-12-14 om 3 50 39 PM](https://github.com/latoyaln/fix-the-flow-interactive-website/assets/76912011/030b0277-8df8-45b1-8dfe-6aa0d695050b)
 
-### User Interface Design 
-
-Ik heb gekeken naar mijn interactieve website en waar ik feedback, feedforward en progressive disclosure gebruik
-
-![user interfaced](https://github.com/latoyaln/fix-the-flow-interactive-website/assets/76912011/0dff201e-e697-439b-af6f-bb6c36548203)
-
-Bij feedback ziet de gebruiker dat je kan filteren. De feedback verteld de gebruiker waarop er gefilterd kan worden. Er zijn meerdere opties mogelijk. Bij feedforward is te zien dat de gebruiker op sport heeft geklikt. De feedforward verteld de gebruiker wat je kan verwachten als initiatief opties. De progressive disclosure geeft tenslotte de enige sport initiatief weer. Als de gebruiker geintresseerd is kan die op meer informatie klikken.
