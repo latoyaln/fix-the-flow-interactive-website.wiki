@@ -18,6 +18,14 @@ Ik heb samen met een gebruiker mijn filter getest. De gebruiker heeft eerst mijn
 
 De filter is duidelijk en heeft een clean look. Alleen als je bij initiatieven scrollt en klikt op meer informatie weet je niet waar je naar toe gaat. Je wordt geleid naar een andere pagina maar het zou misschien ook een idee zijn om op dezelfde pagina te blijven en daar meer informatie te krijgen. Ook werkt de meer informatie knop alleen als je op de tekst 'meer informatie' klikt. Het zou fijn zijn als de button zelf werkt dus niet alleen het woord. Dit kan door bijvoorbeeld een label te maken.
 
+### User Interface Design 
+
+Ik heb gekeken naar mijn interactieve website en waar ik feedback, feedforward en progressive disclosure gebruik
+
+![user interfaced](https://github.com/latoyaln/fix-the-flow-interactive-website/assets/76912011/0dff201e-e697-439b-af6f-bb6c36548203)
+
+Bij feedback ziet de gebruiker dat je kan filteren. De feedback verteld de gebruiker waarop er gefilterd kan worden. Er zijn meerdere opties mogelijk. Bij feedforward is te zien dat de gebruiker op sport heeft geklikt. De feedforward verteld de gebruiker wat je kan verwachten als initiatief opties. De progressive disclosure geeft tenslotte de enige sport initiatief weer. Als de gebruiker geintresseerd is kan die op meer informatie klikken.
+
 ## Zero state
 
 Bij de zero state test is er gekeken naar:
